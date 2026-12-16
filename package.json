@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "npx tsc src/lib/costEngine.test.ts --module commonjs --moduleResolution node --target es2022 --esModuleInterop --outDir .tmp-test && node .tmp-test/costEngine.test.js"
+
   },
   "dependencies": {
     "next": "16.5.2",
