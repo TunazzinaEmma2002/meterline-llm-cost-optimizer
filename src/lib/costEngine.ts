@@ -129,7 +129,7 @@ export const calculateWorkloadSavings = (
   const totalInputTokens = requests * inputTokens;
   const cachedInputTokens = totalInputTokens * cacheShare;
   const uncachedInputTokens = totalInputTokens - cachedInputTokens;
-  const totalOutputTokens = requests * outputTokens;
+
 
   const cacheDiscountPerToken =
     (recommendedModel.inputPer1M *
